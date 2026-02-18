@@ -18,28 +18,28 @@ const StickyCards = () => {
         " Every element is built to snap into place. We design modular systems where clarity, structure, and reuse come first-no clutter, no excess",
     },
     {
-      index: "01",
+      index: "02",
       title: "Modularity",
       image: "/images/img-2.jpg",
       description:
         " Every element is built to snap into place. We design modular systems where clarity, structure, and reuse come first-no clutter, no excess",
     },
     {
-      index: "01",
+      index: "03",
       title: "Modularity",
       image: "/images/img-2.jpg",
       description:
         " Every element is built to snap into place. We design modular systems where clarity, structure, and reuse come first-no clutter, no excess",
     },
     {
-      index: "01",
+      index: "04",
       title: "Modularity",
       image: "/images/img-3.jpg",
       description:
         " Every element is built to snap into place. We design modular systems where clarity, structure, and reuse come first-no clutter, no excess",
     },
     {
-      index: "01",
+      index: "05",
       title: "Modularity",
       image: "/images/img-4.jpg",
       description:
@@ -65,7 +65,7 @@ const StickyCards = () => {
         }
         if (index < stickyCards.length - 1) {
           ScrollTrigger.create({
-            trigger: stickyCards[index + 0.5],
+            trigger: stickyCards[index + 1],
             start: "top bottom",
             end: "top top",
             onUpdate: (self) => {
